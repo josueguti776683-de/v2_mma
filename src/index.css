@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@keyframes borderBlinkRed {
+  0%, 100% {
+    border-color: #dc2626;
+    box-shadow: 0 0 12px rgba(220, 38, 38, 0.7);
+  }
+  50% {
+    border-color: #fca5a5;
+    box-shadow: 0 0 4px rgba(220, 38, 38, 0.1);
+  }
+}
+
+@keyframes borderBlinkOrange {
+  0%, 100% {
+    border-color: #e87722;
+    box-shadow: 0 0 12px rgba(232, 119, 34, 0.7);
+  }
+  50% {
+    border-color: #fed7aa;
+    box-shadow: 0 0 4px rgba(232, 119, 34, 0.1);
+  }
+}
+
+.animate-border-blink-red {
+  animation: borderBlinkRed 0.8s infinite;
+}
+
+.animate-border-blink-orange {
+  animation: borderBlinkOrange 0.8s infinite;
+}
+

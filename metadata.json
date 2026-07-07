@@ -1,0 +1,6 @@
+{
+  "name": "MMA Study App",
+  "description": "Aplicación interactiva de estudio de vocabulario y escenarios con repetición espaciada (SRS).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
